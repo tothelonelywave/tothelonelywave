@@ -16,9 +16,10 @@ All the drawings that in my profile and atabook are drawn by me
 <p align="center">
 I'm alright with using English while chatting but I prefer Vietnamese (if you're Vietnamese)
   <p align="center">
-Mình thân thiện, cần gì cứ nói. Khá thoáng nên bạn giữ phép lịch sự tối thiểu là được. Hạn chế tiếp xúc với người dưới 15 tuổi vì mình gặp một số trường hợp khá là tiềm năng (và không muốn gặp lại thêm lần nào nữa)
+Mình thân thiện, cần gì cứ nói. Khá thoáng nên bạn giữ phép lịch sự tối thiểu là được. Hạn chế tiếp xúc với người dưới 15 tuổi vì mình gặp một số trường hợp khá là tài năng (và không muốn gặp lại thêm lần nào nữa)
  <p align="center">
-   <img width="300" height="250" alt="930344407_122123486103492127_1472589401916660693_n" src="https://github.com/user-attachments/assets/abf1027c-0564-41e3-82de-a49aa645aad1" />
+ <img width="100" height="100" alt="936889224_122124848643492127_3544626177958158385_n" src="https://github.com/user-attachments/assets/120654cb-8977-4948-b38c-1dfa92d98bb7" />
+
 
     
 <div align="center">
